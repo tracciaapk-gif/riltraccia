@@ -1,0 +1,30 @@
+{
+    "name": "apitest",
+    "version": "1.0.0",
+    "description": "Testing For api",
+    "main": "index.ts",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "dev": "nodemon index.ts"
+    },
+    "author": "Traccia",
+    "license": "ISC",
+    "dependencies": {
+        "@xmldom/xmldom": "^0.8.10",
+        "axios": "^1.7.7",
+        "cors": "^2.8.5",
+        "dotenv": "^16.3.1",
+        "express": "^4.21.1",
+        "serverless-http": "^3.2.0",
+        "ts-node": "^10.9.2",
+        "word-wrap": "^1.2.5",
+        "xml-js": "^1.6.11"
+    },
+    "devDependencies": {
+        "@types/cors": "^2.8.17",
+        "@types/express": "^5.0.0",
+        "@types/node": "^22.8.7",
+        "nodemon": "^3.1.7",
+        "typescript": "^5.3.2"
+    }
+}
